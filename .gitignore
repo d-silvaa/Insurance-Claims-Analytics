@@ -1,0 +1,22 @@
+# Bases de datos y archivos pesados
+*.csv
+*.xlsx
+*.parquet
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Entornos virtuales y Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Archivos de SO
+.DS_Store
+Thumbs.db
